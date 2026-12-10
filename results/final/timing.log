@@ -1,0 +1,120 @@
+{
+ "hardware": {
+  "platform": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "logical_cpus": 24,
+  "note": "laptop; single-threaded; no GPU"
+ },
+ "threads": {
+  "torch": 1,
+  "OMP_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1"
+ },
+ "warmup_conditions": 3,
+ "timed_conditions": 40,
+ "budget": 89,
+ "rebuilt_base_max_abs_loading_diff": 0.0,
+ "reusable_preprocessing": {
+  "static_build_incl_lodf_hops_s": 0.009777499974006787,
+  "lodf_only_s": 0.0008027000003494322,
+  "gbm_load_s": 0.2448533000133466,
+  "gnn_load_s": 0.04515069999615662
+ },
+ "per_condition": {
+  "dc": {
+   "features": {
+    "median_s": 0.00034729999606497586,
+    "p95_s": 0.0018161000160034741,
+    "n": 40
+   },
+   "screening": {
+    "median_s": 0.00011970000923611224,
+    "p95_s": 0.0006609300049603915,
+    "n": 40
+   },
+   "ac_verify": {
+    "median_s": 1.6766850500134751,
+    "p95_s": 5.159264419996177,
+    "n": 40
+   },
+   "end_to_end": {
+    "median_s": 1.6771298000094248,
+    "p95_s": 5.160634395002851,
+    "n": 40
+   }
+  },
+  "proxy": {
+   "features": {
+    "median_s": 2.00001522898674e-07,
+    "p95_s": 4.00003045797348e-07,
+    "n": 40
+   },
+   "screening": {
+    "median_s": 0.00043509999522939324,
+    "p95_s": 0.0012436949997209003,
+    "n": 40
+   },
+   "ac_verify": {
+    "median_s": 1.6594303999881959,
+    "p95_s": 4.959326529984535,
+    "n": 40
+   },
+   "end_to_end": {
+    "median_s": 1.6598634499823675,
+    "p95_s": 4.962479929982508,
+    "n": 40
+   }
+  },
+  "gbm": {
+   "features": {
+    "median_s": 0.017021799998474307,
+    "p95_s": 0.045821869994688305,
+    "n": 40
+   },
+   "screening": {
+    "median_s": 0.14783955000166316,
+    "p95_s": 0.7066263899978367,
+    "n": 40
+   },
+   "ac_verify": {
+    "median_s": 1.65881174999231,
+    "p95_s": 5.608900194990563,
+    "n": 40
+   },
+   "end_to_end": {
+    "median_s": 1.8185656999849016,
+    "p95_s": 6.372080274991457,
+    "n": 40
+   }
+  },
+  "gnn": {
+   "features": {
+    "median_s": 0.016416149999713525,
+    "p95_s": 0.053563669996219664,
+    "n": 40
+   },
+   "screening": {
+    "median_s": 0.3042229500133544,
+    "p95_s": 0.9730386300143435,
+    "n": 40
+   },
+   "ac_verify": {
+    "median_s": 1.6422377499984577,
+    "p95_s": 5.013593885004229,
+    "n": 40
+   },
+   "end_to_end": {
+    "median_s": 1.9589361000107601,
+    "p95_s": 5.897892249995493,
+    "n": 40
+   }
+  }
+ },
+ "exhaustive_ac": {
+  "median_s": 3.085790500001167,
+  "p95_s": 9.521327014996496,
+  "n": 40
+ },
+ "split": "test"
+}
