@@ -2,6 +2,10 @@
 
 Conventions (fixed in freeze 2):
 * Ranking per condition: score descending, ties by lower canonical outage row (change 21); NaN scores last.
+  Scores are rounded to SCORE_DECIMALS (1e-8 loading units) before ranking and thresholding, so that
+  floating-point noise (~1e-14, e.g. BLAS threading or an equivalent recomputation) cannot decide near-ties;
+  exact ties are then resolved by change 21. Fixed before freeze 2 after the validation dry run showed
+  stored vs recomputed proxy scores ranking near-ties differently.
 * Budgets: ceil(b * 177): 10% -> 18, 20% -> 36, 50% -> 89 (primary).
 * Positives: converged contingencies whose max post-outage loading over monitored branches > threshold.
   Non-converged contingencies are excluded from primary metrics but still occupy ranks (no oracle).
@@ -21,11 +25,16 @@ PRIMARY = "50"
 BOOTSTRAP_B = 2000
 BOOTSTRAP_SEED = 2026120905
 TARGET_RECALL = 0.99
+SCORE_DECIMALS = 8
+
+
+def canon_scores(s: np.ndarray) -> np.ndarray:
+    return np.round(np.nan_to_num(np.asarray(s, float), nan=-np.inf), SCORE_DECIMALS)
 
 
 def ranking(s: np.ndarray) -> np.ndarray:
     """Indices of outages in screening order."""
-    return np.lexsort((np.arange(len(s)), -np.nan_to_num(np.asarray(s, float), nan=-np.inf)))
+    return np.lexsort((np.arange(len(s)), -canon_scores(s)))
 
 
 def rank_of(s: np.ndarray) -> np.ndarray:
@@ -48,12 +57,12 @@ def calls_to_full_recall(scores: np.ndarray, pos: np.ndarray) -> np.ndarray:
 
 def threshold_for_recall(scores: np.ndarray, pos: np.ndarray, target: float = TARGET_RECALL) -> float:
     """Largest score threshold tau with recall(score >= tau) >= target (validation only)."""
-    ps = np.sort(scores[pos])[::-1]
+    ps = np.sort(canon_scores(scores)[pos])[::-1]
     return float(ps[math.ceil(target * len(ps)) - 1])
 
 
 def threshold_mode(scores: np.ndarray, pos: np.ndarray, tau: float) -> dict:
-    flag = np.nan_to_num(scores, nan=-np.inf) >= tau
+    flag = canon_scores(scores) >= tau
     return {"tau": tau, "recall": float((flag & pos).sum() / pos.sum()), "ac_calls_total": int(flag.sum()),
             "ac_calls_per_condition_median": float(np.median(flag.sum(axis=1)))}
 

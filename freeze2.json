@@ -1,0 +1,204 @@
+{
+ "freeze": 2,
+ "scope": "model/evaluation freeze before the locked test evaluation",
+ "selected": {
+  "gbm": {
+   "config_id": 3,
+   "config": {
+    "max_leaf_nodes": 63,
+    "learning_rate": 0.1,
+    "l2_regularization": 1.0,
+    "max_iter": 1000,
+    "early_stopping": true,
+    "n_iter_no_change": 10,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "random_state": 0,
+    "loss": "HuberLoss(delta=0.05)"
+   },
+   "n_iter": 190,
+   "val_recall@50": 0.9306029579067122,
+   "val_loss": 7.835330136758189e-06,
+   "model_file": "results/models/gbm_cfg3.pkl",
+   "model_sha256": "bf5c5138ca566cf457296efe26fad0423ad1b0bbb3fe4eb5b004a7ca9d1f0476"
+  },
+  "gnn": {
+   "config_id": 1,
+   "config": {
+    "layers": 3,
+    "hidden": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_graphs": 32,
+    "max_epochs": 150,
+    "patience": 15,
+    "dropout": 0.1,
+    "seed": 2026120906
+   },
+   "best_epoch": 50,
+   "epochs_run": 66,
+   "val_recall@50": 0.9271899886234357,
+   "val_loss": 1.1012173041118051e-05,
+   "model_file": "results/models/gnn_cfg1.pt",
+   "model_sha256": "80ab0f459a63169c811a342527ef00bec2746cbb09f3fcddbe18668a9b14868e"
+  }
+ },
+ "grid_results": {
+  "gbm": [
+   {
+    "config_id": 0,
+    "val_recall@50": 0.9268107698141828,
+    "val_recall@50_at_training": 0.9268107698141828,
+    "val_loss": 9.930254341236286e-06
+   },
+   {
+    "config_id": 1,
+    "val_recall@50": 0.9294653014789533,
+    "val_recall@50_at_training": 0.9294653014789533,
+    "val_loss": 8.372723664651136e-06
+   },
+   {
+    "config_id": 2,
+    "val_recall@50": 0.9306029579067122,
+    "val_recall@50_at_training": 0.9306029579067122,
+    "val_loss": 8.459347250810465e-06
+   },
+   {
+    "config_id": 3,
+    "val_recall@50": 0.9306029579067122,
+    "val_recall@50_at_training": 0.9306029579067122,
+    "val_loss": 7.835330136758189e-06
+   }
+  ],
+  "gnn": [
+   {
+    "config_id": 0,
+    "val_recall@50": 0.9017823284034888,
+    "val_recall@50_at_training": 0.9017823284034888,
+    "val_loss": 1.4932052692872188e-05
+   },
+   {
+    "config_id": 1,
+    "val_recall@50": 0.9271899886234357,
+    "val_recall@50_at_training": 0.9271899886234357,
+    "val_loss": 1.1012173041118051e-05
+   },
+   {
+    "config_id": 2,
+    "val_recall@50": 0.9055745164960182,
+    "val_recall@50_at_training": 0.9055745164960182,
+    "val_loss": 1.1406365369817667e-05
+   },
+   {
+    "config_id": 3,
+    "val_recall@50": 0.9082290481607888,
+    "val_recall@50_at_training": 0.9082290481607888,
+    "val_loss": 1.0386288856752586e-05
+   }
+  ]
+ },
+ "comparator": {
+  "method": "proxy",
+  "rule": "higher validation recall@50% at label 1.001; tie -> proxy",
+  "val_recall@50": {
+   "dc": 0.7121729237770194,
+   "proxy": 0.8987485779294653
+  }
+ },
+ "val_recall@50_all_methods": {
+  "dc": {
+   "1.001": 0.7121729237770194,
+   "1.05": 0.9056429232192414
+  },
+  "proxy": {
+   "1.001": 0.8987485779294653,
+   "1.05": 0.996299722479186
+  },
+  "gbm": {
+   "1.001": 0.9306029579067122,
+   "1.05": 1.0
+  },
+  "gnn": {
+   "1.001": 0.9271899886234357,
+   "1.05": 1.0
+  }
+ },
+ "threshold_mode_tau": {
+  "dc": {
+   "1.001": 0.94950302,
+   "1.05": 0.98417639
+  },
+  "proxy": {
+   "1.001": 0.99999992,
+   "1.05": 1.03259512
+  },
+  "gbm": {
+   "1.001": 1.0007649,
+   "1.05": 1.05087976
+  },
+  "gnn": {
+   "1.001": 1.00070095,
+   "1.05": 1.05067658
+  }
+ },
+ "g_tertile_bounds_train": [
+  0.9372581668992116,
+  1.0117127655984235
+ ],
+ "constants": {
+  "budgets": {
+   "10": 18,
+   "20": 36,
+   "50": 89
+  },
+  "primary_budget": "50",
+  "label_threshold": 1.001,
+  "sensitivity_threshold": 1.05,
+  "bootstrap_B": 2000,
+  "bootstrap_seed": 2026120905,
+  "decision_margin_pp": 2.0,
+  "target_recall_threshold_mode": 0.99,
+  "b7_support": {
+   "min_positive_contingencies": 50,
+   "min_conditions": 15,
+   "min_positive_pairs": 100
+  }
+ },
+ "sha256": {
+  "pyproject.toml": "c69b1bf6d755c38a532140e2d353edaabf5080a76a09667ee4e8996beb08d2b0",
+  "uv.lock": "1014dc93265835978e5ea37d1b6e3c40d3d99d405b84eb8cd6d24f8204a2f79e",
+  "freeze1.json": "76e927b9e5f35b7071cd475ae0027c6176a1a3cb1d5813ab367434b3ba5e82b7",
+  "freeze1a.json": "e45f460f9482c02f1c30980ad6076f5a5760e8c5a802d63c74bbf3140ae333cb",
+  "src/gridscreen/__init__.py": "bfb3c9f9287ba7923dd425d1fb0aecc7fef6197e212e9711ab0f0da0ef7fc616",
+  "src/gridscreen/benchmark.py": "7b46fb1ffd4ccc80ad9fbd7b833e0bc8cf58c07fe378f37cccd7ef3dd9af34cd",
+  "src/gridscreen/dataset.py": "ffe54e802805ebfa5d6e66c6cadd7e5255484c63836690afbbf390c6dea17258",
+  "src/gridscreen/dispatch.py": "b4008b41e09b19272c1b497d19c1416d1405e97d976f6136985552bd3b763967",
+  "src/gridscreen/evaluation.py": "4deecf77c591e46ae1cb14e66ccc866378cd2fbf9c11533428a6c28117c62636",
+  "src/gridscreen/features.py": "eb72789a8a57f26960d3e5a2d9dd7f796fd09c673a20dae367b8c3383c4224dc",
+  "src/gridscreen/fidelity.py": "4ad4520eb29017ea0319c2597773baa82cacde85153e6ddff843e27ccec57eee",
+  "src/gridscreen/generate.py": "969cab507405f2fc5c50a99e8b305fdffc9c1cf1f6d94aa4ecb14323f2d82c7d",
+  "src/gridscreen/gnn.py": "e629d9488226af91b1c324a31c0341f422a718164b4175a457a89d8c54827345",
+  "src/gridscreen/lodf.py": "d983afff90090562c3aa0570ec087b9090755a14b9384d6334ee8d4963a87ea1",
+  "src/gridscreen/modeldata.py": "a993cee447f3c744da4782ae3763198810111e9b56e81da8ed66f52484286395",
+  "src/gridscreen/powerflow.py": "4416b1ee4b81b7924d46786a18789f120fde11e63f458f6663f6f23c62c6a11e",
+  "src/gridscreen/reference.py": "5da0f91af898ecef02912e4517e6423edc899059dab85c6fea6d2764fd5b9e1c",
+  "scripts/train_gbm.py": "a4e882141ff88ebcdbea460d507e86ab542ca39a7207f857f8628580df71fa8c",
+  "scripts/train_gnn.py": "29fc72d8e738cd3dfc584272671164abcf2df18b6cca5e77a180ccae0d0db7c5",
+  "scripts/select_freeze2.py": "bf6af7f78ea6591bcc5197e06f11ef4d902922cfbd5ecf746f389dcea65cc962",
+  "scripts/evaluate.py": "434912caae61b4d58535f4f32ac04042218ee33e4e86ae465f5c55bc113d1497",
+  "scripts/timing.py": "324cc5e949c12d119eb9aba62712fd8c8579e0a1609216fb10e8e2225d879295",
+  "scripts/make_freeze.py": "0951df00ecc1494288b1e4c547797310248b263bcaf7c60e709f2b5c837e7c78",
+  "results/models/gbm_cfg3.pkl": "bf5c5138ca566cf457296efe26fad0423ad1b0bbb3fe4eb5b004a7ca9d1f0476",
+  "results/models/gnn_cfg1.pt": "80ab0f459a63169c811a342527ef00bec2746cbb09f3fcddbe18668a9b14868e",
+  "results/models/gnn_normalizer.json": "36586c6ef901baf8cec51b850a30ffa7af68eb1c61fa165b655010e4b548982e",
+  "results/m3/alpha.json": "935f6ac8b93fc0b6696dba5689500603d7860661cc17103fb6265e570a7a31c4",
+  "results/m3/gbm_cfg0.json": "37f37eab2fc163fee5f46bc9adfe8d1cb4a85f921cd0399fc5d63835309df8f7",
+  "results/m3/gbm_cfg1.json": "923a9d7c4f845d090c0a1fb018726124300a4f42e1eb9f9c3b87fdf817027ba6",
+  "results/m3/gbm_cfg2.json": "34835277d2be22f47e5235d0ea53e8d4cc723c6e6bde4170e892becc6595cf7e",
+  "results/m3/gbm_cfg3.json": "f5c1429ba2833b78d9b25d646790676f594e34eca44beda0f445d614f20e63a6",
+  "results/m3/gnn_cfg0.json": "7c2fc1fb3ce13a64295e78aa15e904b3b7ebb390dcf3d4903bdbcf4d1cdd679a",
+  "results/m3/gnn_cfg1.json": "05931c0ee3f0f0c364c46f423a5b93243ff9d18ec377b3321a43c7fde313a7eb",
+  "results/m3/gnn_cfg2.json": "2dd092816b573c779ac607dc2604b6ab7f875d2214ba9c9fa8223de197bb5fbc",
+  "results/m3/gnn_cfg3.json": "65cf004612449f24a2d3f5235597a35e4534aaf4906e3192a56ddba6fb129aee"
+ }
+}

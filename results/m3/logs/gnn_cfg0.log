@@ -1,0 +1,38 @@
+C:\Users\Ryano\Projects\gnn-outage-screening\scripts\train_gnn.py:95: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:839.)
+  tl, tw = tl + float(n), tw + float(d)
+{"epoch": 0, "train_loss": 0.00015298736549103586, "val_loss": 7.105847953164249e-05, "seconds": 174.5792022999958}
+{"epoch": 1, "train_loss": 5.7813290670709246e-05, "val_loss": 5.038664316842375e-05, "seconds": 128.91711839998607}
+{"epoch": 2, "train_loss": 4.849454531001403e-05, "val_loss": 6.0524213844507035e-05, "seconds": 166.7613166999945}
+{"epoch": 3, "train_loss": 4.080841283913255e-05, "val_loss": 4.3254673167089043e-05, "seconds": 175.64993149999646}
+{"epoch": 4, "train_loss": 3.5934839118069556e-05, "val_loss": 4.1909633916847307e-05, "seconds": 174.79397249998874}
+{"epoch": 5, "train_loss": 3.792931873805436e-05, "val_loss": 4.368711839115382e-05, "seconds": 168.92779580000206}
+{"epoch": 6, "train_loss": 3.65394997672658e-05, "val_loss": 3.582791072615354e-05, "seconds": 182.3769573000027}
+{"epoch": 7, "train_loss": 3.7109217163533765e-05, "val_loss": 3.3868045738533195e-05, "seconds": 168.44736379999085}
+{"epoch": 8, "train_loss": 3.069934857172081e-05, "val_loss": 3.606672587939946e-05, "seconds": 178.0339771999861}
+{"epoch": 9, "train_loss": 3.0972674531885094e-05, "val_loss": 4.058916007663398e-05, "seconds": 176.50473539999803}
+{"epoch": 10, "train_loss": 2.94189333083056e-05, "val_loss": 4.7761031727214117e-05, "seconds": 822.9725355999835}
+{"epoch": 11, "train_loss": 2.7841413624817502e-05, "val_loss": 2.986152851376136e-05, "seconds": 49.14989530001185}
+{"epoch": 12, "train_loss": 2.6494137992003902e-05, "val_loss": 2.420041976044762e-05, "seconds": 46.627894000004744}
+{"epoch": 13, "train_loss": 2.0498804482125165e-05, "val_loss": 2.5602572882423195e-05, "seconds": 48.54431019999902}
+{"epoch": 14, "train_loss": 2.0884375800322568e-05, "val_loss": 2.2352780579414706e-05, "seconds": 50.63255130001926}
+{"epoch": 15, "train_loss": 1.8800770160903072e-05, "val_loss": 2.6207950633723167e-05, "seconds": 46.8966968000168}
+{"epoch": 16, "train_loss": 1.7445247903465906e-05, "val_loss": 2.243664271673511e-05, "seconds": 48.42275860000518}
+{"epoch": 17, "train_loss": 1.6956337416300648e-05, "val_loss": 2.59644510296161e-05, "seconds": 47.6054923000047}
+{"epoch": 18, "train_loss": 1.7048531612716484e-05, "val_loss": 1.4932052692872188e-05, "seconds": 47.221189000003505}
+{"epoch": 19, "train_loss": 1.887457203662727e-05, "val_loss": 1.7393880227886803e-05, "seconds": 49.364732999994885}
+{"epoch": 20, "train_loss": 1.4670166871454223e-05, "val_loss": 1.7772442904077375e-05, "seconds": 46.23904690000927}
+{"epoch": 21, "train_loss": 1.586807904664239e-05, "val_loss": 2.569353696070374e-05, "seconds": 45.28635719997692}
+{"epoch": 22, "train_loss": 1.5296949697989812e-05, "val_loss": 1.629833506545666e-05, "seconds": 46.70715599998948}
+{"epoch": 23, "train_loss": 1.6776413227776802e-05, "val_loss": 2.385289654101052e-05, "seconds": 46.203854699997464}
+{"epoch": 24, "train_loss": 1.4710128336161883e-05, "val_loss": 4.396333287764633e-05, "seconds": 46.64074149998487}
+{"epoch": 25, "train_loss": 1.8488568742715978e-05, "val_loss": 2.737710243173459e-05, "seconds": 46.22607910001534}
+{"epoch": 26, "train_loss": 1.4003072372305271e-05, "val_loss": 2.0386034460026613e-05, "seconds": 47.845314900012454}
+{"epoch": 27, "train_loss": 1.5312000498164825e-05, "val_loss": 1.68800631588916e-05, "seconds": 47.15509240000392}
+{"epoch": 28, "train_loss": 1.4543077590090319e-05, "val_loss": 1.5092635039945577e-05, "seconds": 45.93268180001178}
+{"epoch": 29, "train_loss": 1.4632799755691781e-05, "val_loss": 2.0909889957175292e-05, "seconds": 48.200268699991284}
+{"epoch": 30, "train_loss": 1.34315572309075e-05, "val_loss": 1.6266510326509234e-05, "seconds": 46.92456569999922}
+{"epoch": 31, "train_loss": 1.2529132243017425e-05, "val_loss": 2.2495209006786227e-05, "seconds": 44.89232900002389}
+{"epoch": 32, "train_loss": 1.3683612011725369e-05, "val_loss": 1.9486320313438953e-05, "seconds": 48.78457220000564}
+{"epoch": 33, "train_loss": 1.3221005708901997e-05, "val_loss": 1.555324443265853e-05, "seconds": 43.82175630002166}
+{"config_id": 0, "config": {"layers": 3, "hidden": 64, "lr": 0.001, "weight_decay": 0.0001, "batch_graphs": 32, "max_epochs": 150, "patience": 15, "dropout": 0.1, "seed": 2026120906}, "threads": 4, "epochs_run": 34, "best_epoch": 18, "val_loss": 1.4932052692872188e-05, "val_recall@50": 0.9017823284034888, "train_seconds": 3603.5602691000095, "alpha": 43.7949461947954, "peak_wset_mb": 830.04296875, "peak_private_mb": 1132.1015625, "model_file": "results/models/gnn_cfg0.pt", "model_sha256": "d95c7f991008fb59a1f06b104c44c9161fb809021dd0e0201f5fffef1a202660"}
