@@ -1,0 +1,2 @@
+# Store and check out every file byte-for-byte: hashes in freeze1.json and benchmark.CASES depend on it.
+* -text

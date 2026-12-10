@@ -1,0 +1,63 @@
+{
+ "freeze": 1,
+ "scope": "dataset/protocol (before main generation)",
+ "protocol_version": "1.2",
+ "config": {
+  "case": "case118",
+  "pglib_commit": "dc6be4b2f85ca0e776952ec22cbd4c22396ea5a3",
+  "n_accepted_conditions": 200,
+  "split_counts": {
+   "train": 120,
+   "val": 40,
+   "test": 40
+  },
+  "split_unit": "operating condition",
+  "split_salt": "gridscreen-freeze1-split-v1",
+  "main_root_seed": 2026120902,
+  "pilot_root_seed_excluded": 2026120901,
+  "load_model": {
+   "g_low": 0.85,
+   "g_high": 1.1,
+   "region_sigma": 0.05,
+   "bus_sigma": 0.05,
+   "trunc_sigmas": 2.0,
+   "n_regions": 3
+  },
+  "acceptance": {
+   "max_loading": 1.001,
+   "v_margin": 0.005,
+   "slack_p_margin_mw": 1.0
+  },
+  "dispatch_policy": "A: AC-OPF proposal (OPF_FLOW_LIM=0) + independent audit + AC PF acceptance",
+  "opf_kwargs": {
+   "OPF_FLOW_LIM": 0,
+   "calculate_voltage_angles": true,
+   "init": "flat",
+   "delta": 1e-10,
+   "numba": true
+  },
+  "label_threshold": 1.001,
+  "sensitivity_threshold": 1.05,
+  "eligible_outages": 177,
+  "primary_endpoint": "micro contingency recall at 89/177 (50.28%), label 1.001",
+  "success_rule": "GNN-phys - comparator >= 2 pp and paired grouped-bootstrap 95% CI > 0",
+  "workers": 1
+ },
+ "sha256": {
+  "docs/PROTOCOL.md": "3464bc671b6ab06d39cdad0370f776ce5300759ac9d665f7b2980c1b35a2e14d",
+  "pyproject.toml": "c69b1bf6d755c38a532140e2d353edaabf5080a76a09667ee4e8996beb08d2b0",
+  "uv.lock": "1014dc93265835978e5ea37d1b6e3c40d3d99d405b84eb8cd6d24f8204a2f79e",
+  "src/gridscreen/__init__.py": "bfb3c9f9287ba7923dd425d1fb0aecc7fef6197e212e9711ab0f0da0ef7fc616",
+  "src/gridscreen/benchmark.py": "7b46fb1ffd4ccc80ad9fbd7b833e0bc8cf58c07fe378f37cccd7ef3dd9af34cd",
+  "src/gridscreen/dispatch.py": "b4008b41e09b19272c1b497d19c1416d1405e97d976f6136985552bd3b763967",
+  "src/gridscreen/fidelity.py": "4ad4520eb29017ea0319c2597773baa82cacde85153e6ddff843e27ccec57eee",
+  "src/gridscreen/generate.py": "969cab507405f2fc5c50a99e8b305fdffc9c1cf1f6d94aa4ecb14323f2d82c7d",
+  "src/gridscreen/lodf.py": "d983afff90090562c3aa0570ec087b9090755a14b9384d6334ee8d4963a87ea1",
+  "src/gridscreen/powerflow.py": "4416b1ee4b81b7924d46786a18789f120fde11e63f458f6663f6f23c62c6a11e",
+  "src/gridscreen/reference.py": "5da0f91af898ecef02912e4517e6423edc899059dab85c6fea6d2764fd5b9e1c",
+  "data/benchmarks/pglib-v23.07/LICENSE": "95b1cd9fee1676221d74f7c0cbba622d98ac098e9b317b3848113ef4356ab4fd",
+  "data/benchmarks/pglib-v23.07/SHA256SUMS": "4705291a5a607b0dab886f53b71d9e235c02de6db04d8ddc354dcee654653866",
+  "data/benchmarks/pglib-v23.07/pglib_opf_case118_ieee.m": "b1af0833849040c04babc3700631cff0d9afa66b79c5d3e13ae79bdf516cec78",
+  "data/benchmarks/pglib-v23.07/pglib_opf_case30_ieee.m": "cae3290639d989731d32428aacf30c0b918bc91db73bc54791f3aa62d3f76c70"
+ }
+}

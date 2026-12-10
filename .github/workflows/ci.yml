@@ -1,0 +1,21 @@
+# Prepared, not yet run: no remote repository exists. Hosted CI status: NOT RUN.
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv python install 3.12
+      - run: uv sync --locked --python 3.12   # CPU torch via the explicit pytorch-cpu index in pyproject.toml
+      - run: uv run python scripts/smoke_g0.py
+      - run: uv run pytest -q

@@ -1,0 +1,7 @@
+python 3.12.5 Windows-11-10.0.26100-SP0 C:\Users\Ryano\Projects\gnn-outage-screening\.venv\Scripts\python.exe
+[PASS] imports (11.76s): {'numpy': '2.4.6', 'scipy': '1.18.1', 'pandas': '2.3.3', 'networkx': '3.7', 'numba': '0.66.0', 'pandapower': '3.5.6', 'sklearn': '1.9.1', 'torch': '2.12.1+cpu', 'torch_geometric': '2.8.1', 'matplotlib': '3.11.2', 'pyarrow': '26.0.1'}
+[PASS] numerics (0.00s): dense residual 5.55e-16; sparse == dense
+[PASS] pyg_gineconv_fwd_bwd (0.08s): out (16, 8), loss 0.1455, grad-norm sum 1.1313, threads 16
+[PASS] pandapower_pf (2.90s): case30 (pandapower built-in) converged; slack P 25.974 MW
+[PASS] sklearn_fit (0.51s): HGB R^2(train) 0.991
+[PASS] parquet (0.11s): round trip identical (int64, float32, str)

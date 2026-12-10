@@ -1,0 +1,204 @@
+{
+ "case": "case30",
+ "root_seed": 2026120901,
+ "n_sampled": 10,
+ "n_accepted": 8,
+ "acceptance_rate": 0.8,
+ "reason_counts": {
+  "ACCEPTED": 8,
+  "OPF_FAIL": 2
+ },
+ "n_eligible_outages": 38,
+ "budgets": {
+  "10%": 4,
+  "20%": 8,
+  "50%": 19
+ },
+ "dispatch_policy": "A: AC-OPF proposal (PIPS, OPF_FLOW_LIM=0 |S|<=rateA both terminals) + audit + AC PF acceptance",
+ "load_model": {
+  "g_low": 0.85,
+  "g_high": 1.1,
+  "region_sigma": 0.05,
+  "bus_sigma": 0.05,
+  "trunc_sigmas": 2.0,
+  "n_regions": 3
+ },
+ "accept": {
+  "max_loading": 1.001,
+  "v_margin": 0.005,
+  "slack_p_margin_mw": 1.0
+ },
+ "label_threshold": 1.001,
+ "lodf_build_seconds": 0.0037734000070486218,
+ "wall_seconds": 10.47872759999882,
+ "peak_rss_mb": 299.78515625,
+ "workers": 1,
+ "platform": "Windows-11-10.0.26100-SP0",
+ "cpu_logical": 24,
+ "seconds_mean": {
+  "ac_all_outages": 0.5546370500014746,
+  "base_pf": 0.2998456375007663,
+  "opf": 0.33118584000185364,
+  "screen_dc": 0.00026226249974570237,
+  "screen_proxy": 5.31250025233021e-05
+ },
+ "seconds_per_accepted_condition": 1.2243126875055168,
+ "outage_nonconvergence_rate": 0.0,
+ "outage_attempt_histogram": {
+  "1": 304
+ },
+ "labels": {
+  "1.001": {
+   "positive_contingencies": 146,
+   "contingency_prevalence": 0.48026315789473684,
+   "positive_branch_pairs": 154,
+   "branch_pair_prevalence": 0.012664473684210526,
+   "conditions_with_positive": 8,
+   "positives_per_condition": {
+    "min": 17,
+    "median": 18.0,
+    "max": 20
+   },
+   "recall": {
+    "10%": {
+     "oracle": {
+      "caught": 32,
+      "positives": 146,
+      "recall": 0.2191780821917808
+     },
+     "dc_lodf": {
+      "caught": 32,
+      "positives": 146,
+      "recall": 0.2191780821917808
+     },
+     "ac_proxy": {
+      "caught": 32,
+      "positives": 146,
+      "recall": 0.2191780821917808
+     }
+    },
+    "20%": {
+     "oracle": {
+      "caught": 64,
+      "positives": 146,
+      "recall": 0.4383561643835616
+     },
+     "dc_lodf": {
+      "caught": 64,
+      "positives": 146,
+      "recall": 0.4383561643835616
+     },
+     "ac_proxy": {
+      "caught": 64,
+      "positives": 146,
+      "recall": 0.4383561643835616
+     }
+    },
+    "50%": {
+     "oracle": {
+      "caught": 144,
+      "positives": 146,
+      "recall": 0.9863013698630136
+     },
+     "dc_lodf": {
+      "caught": 107,
+      "positives": 146,
+      "recall": 0.7328767123287672
+     },
+     "ac_proxy": {
+      "caught": 106,
+      "positives": 146,
+      "recall": 0.726027397260274
+     }
+    }
+   }
+  },
+  "1.05": {
+   "positive_contingencies": 40,
+   "contingency_prevalence": 0.13157894736842105,
+   "positive_branch_pairs": 48,
+   "branch_pair_prevalence": 0.003947368421052632,
+   "conditions_with_positive": 8,
+   "positives_per_condition": {
+    "min": 5,
+    "median": 5.0,
+    "max": 5
+   },
+   "recall": {
+    "10%": {
+     "oracle": {
+      "caught": 32,
+      "positives": 40,
+      "recall": 0.8
+     },
+     "dc_lodf": {
+      "caught": 32,
+      "positives": 40,
+      "recall": 0.8
+     },
+     "ac_proxy": {
+      "caught": 32,
+      "positives": 40,
+      "recall": 0.8
+     }
+    },
+    "20%": {
+     "oracle": {
+      "caught": 40,
+      "positives": 40,
+      "recall": 1.0
+     },
+     "dc_lodf": {
+      "caught": 40,
+      "positives": 40,
+      "recall": 1.0
+     },
+     "ac_proxy": {
+      "caught": 40,
+      "positives": 40,
+      "recall": 1.0
+     }
+    },
+    "50%": {
+     "oracle": {
+      "caught": 40,
+      "positives": 40,
+      "recall": 1.0
+     },
+     "dc_lodf": {
+      "caught": 40,
+      "positives": 40,
+      "recall": 1.0
+     },
+     "ac_proxy": {
+      "caught": 40,
+      "positives": 40,
+      "recall": 1.0
+     }
+    }
+   }
+  }
+ },
+ "post_contingency_violations": {
+  "outages_with_v_low": 29,
+  "outages_with_v_high": 8,
+  "outages_with_gen_q_viol": 0,
+  "outages_with_slack_p_viol": 0,
+  "outages_with_slack_q_viol": 89,
+  "n_converged_outages": 304
+ },
+ "base_max_loading": {
+  "min": 0.9999999883615178,
+  "max": 1.0000000719307325
+ },
+ "opf_audit_worst": {
+  "max_mva_loading_ref_pi": 1.0000000134030615,
+  "n_branches_above_1": 0.0,
+  "max_v_violation": 0.0,
+  "max_gen_p_violation_mw": 3.5842414118571124e-08,
+  "max_gen_q_violation_mvar": 0.0,
+  "max_slack_violation": 0.0,
+  "max_angle_diff_violation_deg": 0.0,
+  "max_abs_angle_diff_deg": 8.960872524676724
+ }
+}

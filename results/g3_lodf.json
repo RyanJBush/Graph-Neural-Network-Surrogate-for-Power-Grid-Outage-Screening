@@ -1,0 +1,71 @@
+{
+ "validation": [
+  {
+   "case": "case30",
+   "n_branch": 41,
+   "eligible": 38,
+   "max_abs_err_vs_explicit_dc_pu": 1.4654943925052066e-14,
+   "tolerance_pu": 1e-09,
+   "n_outages_checked": 38,
+   "islanding_detected_rows": [
+    12,
+    15,
+    33
+   ],
+   "graph_bridge_rows": [
+    12,
+    15,
+    33
+   ],
+   "islanding_matches_bridges": true,
+   "max_abs_diff_vs_pandapower_makeLODF": 4.188316360398403e-14,
+   "nan_inf_in_eligible_columns": false,
+   "seconds_build_lodf": 0.0026335000002291054,
+   "seconds_screen_all_outages": 3.290000313427299e-05,
+   "PASS": true
+  },
+  {
+   "case": "case118",
+   "n_branch": 186,
+   "eligible": 177,
+   "max_abs_err_vs_explicit_dc_pu": 8.461981115814865e-14,
+   "tolerance_pu": 1e-09,
+   "n_outages_checked": 177,
+   "islanding_detected_rows": [
+    6,
+    8,
+    112,
+    132,
+    133,
+    175,
+    176,
+    182,
+    183
+   ],
+   "graph_bridge_rows": [
+    6,
+    8,
+    112,
+    132,
+    133,
+    175,
+    176,
+    182,
+    183
+   ],
+   "islanding_matches_bridges": true,
+   "max_abs_diff_vs_pandapower_makeLODF": 6.694644838489694e-14,
+   "nan_inf_in_eligible_columns": false,
+   "seconds_build_lodf": 0.07923819999268744,
+   "seconds_screen_all_outages": 0.0002632999967318028,
+   "PASS": true
+  }
+ ],
+ "proxy_outaged_orientation_sensitivity": {
+  "max_abs_loading_diff": 0.0893995089651557,
+  "p99_abs_loading_diff": 0.004357838634808574,
+  "operating_point": "PGLib file placeholders",
+  "note": "difference caused by branch-k losses only"
+ },
+ "G3_PASS": true
+}

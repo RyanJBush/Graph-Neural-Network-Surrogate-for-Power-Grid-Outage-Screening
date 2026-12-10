@@ -1,0 +1,208 @@
+{
+ "n_conditions": 20,
+ "n_outages": 177,
+ "note": "pilot seed; development only",
+ "threshold_1.001": {
+  "10% (k=18)": {
+   "oracle": {
+    "caught": 360,
+    "positives": 1288,
+    "recall": 0.2795
+   },
+   "dc_lodf": {
+    "caught": 352,
+    "positives": 1288,
+    "recall": 0.2733
+   },
+   "ac_proxy": {
+    "caught": 352,
+    "positives": 1288,
+    "recall": 0.2733
+   },
+   "max_possible_gain_over_proxy_pp": 0.621,
+   "oracle_normalized_proxy_recall": 0.9778
+  },
+  "20% (k=36)": {
+   "oracle": {
+    "caught": 693,
+    "positives": 1288,
+    "recall": 0.538
+   },
+   "dc_lodf": {
+    "caught": 599,
+    "positives": 1288,
+    "recall": 0.4651
+   },
+   "ac_proxy": {
+    "caught": 678,
+    "positives": 1288,
+    "recall": 0.5264
+   },
+   "max_possible_gain_over_proxy_pp": 1.165,
+   "oracle_normalized_proxy_recall": 0.9784
+  },
+  "30% (k=54)": {
+   "oracle": {
+    "caught": 904,
+    "positives": 1288,
+    "recall": 0.7019
+   },
+   "dc_lodf": {
+    "caught": 750,
+    "positives": 1288,
+    "recall": 0.5823
+   },
+   "ac_proxy": {
+    "caught": 885,
+    "positives": 1288,
+    "recall": 0.6871
+   },
+   "max_possible_gain_over_proxy_pp": 1.475,
+   "oracle_normalized_proxy_recall": 0.979
+  },
+  "50% (k=89)": {
+   "oracle": {
+    "caught": 1222,
+    "positives": 1288,
+    "recall": 0.9488
+   },
+   "dc_lodf": {
+    "caught": 944,
+    "positives": 1288,
+    "recall": 0.7329
+   },
+   "ac_proxy": {
+    "caught": 1160,
+    "positives": 1288,
+    "recall": 0.9006
+   },
+   "max_possible_gain_over_proxy_pp": 4.814,
+   "oracle_normalized_proxy_recall": 0.9493
+  },
+  "ac_calls_for_100pct_recall_total": {
+   "oracle": 1288,
+   "dc_lodf": 3248,
+   "ac_proxy": 2378
+  },
+  "ac_calls_for_100pct_recall_median_per_condition": {
+   "oracle": 52.0,
+   "dc_lodf": 169.0,
+   "ac_proxy": 130.0
+  }
+ },
+ "threshold_1.05": {
+  "10% (k=18)": {
+   "oracle": {
+    "caught": 360,
+    "positives": 545,
+    "recall": 0.6606
+   },
+   "dc_lodf": {
+    "caught": 333,
+    "positives": 545,
+    "recall": 0.611
+   },
+   "ac_proxy": {
+    "caught": 352,
+    "positives": 545,
+    "recall": 0.6459
+   },
+   "max_possible_gain_over_proxy_pp": 1.468,
+   "oracle_normalized_proxy_recall": 0.9778
+  },
+  "20% (k=36)": {
+   "oracle": {
+    "caught": 545,
+    "positives": 545,
+    "recall": 1.0
+   },
+   "dc_lodf": {
+    "caught": 452,
+    "positives": 545,
+    "recall": 0.8294
+   },
+   "ac_proxy": {
+    "caught": 542,
+    "positives": 545,
+    "recall": 0.9945
+   },
+   "max_possible_gain_over_proxy_pp": 0.55,
+   "oracle_normalized_proxy_recall": 0.9945
+  },
+  "30% (k=54)": {
+   "oracle": {
+    "caught": 545,
+    "positives": 545,
+    "recall": 1.0
+   },
+   "dc_lodf": {
+    "caught": 489,
+    "positives": 545,
+    "recall": 0.8972
+   },
+   "ac_proxy": {
+    "caught": 545,
+    "positives": 545,
+    "recall": 1.0
+   },
+   "max_possible_gain_over_proxy_pp": 0.0,
+   "oracle_normalized_proxy_recall": 1.0
+  },
+  "50% (k=89)": {
+   "oracle": {
+    "caught": 545,
+    "positives": 545,
+    "recall": 1.0
+   },
+   "dc_lodf": {
+    "caught": 499,
+    "positives": 545,
+    "recall": 0.9156
+   },
+   "ac_proxy": {
+    "caught": 545,
+    "positives": 545,
+    "recall": 1.0
+   },
+   "max_possible_gain_over_proxy_pp": 0.0,
+   "oracle_normalized_proxy_recall": 1.0
+  },
+  "ac_calls_for_100pct_recall_total": {
+   "oracle": 545,
+   "dc_lodf": 2421,
+   "ac_proxy": 599
+  },
+  "ac_calls_for_100pct_recall_median_per_condition": {
+   "oracle": 28.0,
+   "dc_lodf": 151.5,
+   "ac_proxy": 29.0
+  }
+ },
+ "contingency_max_loading_error_proxy": {
+  "mae": 0.0057246711311114565,
+  "p95_abs": 0.02140380842781895,
+  "max_abs": 1.2057660383685085
+ },
+ "contingency_max_loading_error_dc": {
+  "mae": 0.03745903110357763,
+  "p95_abs": 0.07319454369752416
+ },
+ "positive_pairs_total": 2037,
+ "positive_pairs_on_base_binding_branches": 1097,
+ "binding_branches_per_condition": {
+  "min": 1,
+  "median": 1.0,
+  "max": 3
+ },
+ "positive_contingency_max_loading_quantiles": {
+  "10": 1.002185583114624,
+  "25": 1.0063655376434326,
+  "50": 1.0296168327331543,
+  "75": 1.1183578968048096,
+  "90": 1.4276081323623657
+ },
+ "positive_contingencies_by_outage_type": {
+  "line": 1148,
+  "trafo": 140
+ }
+}

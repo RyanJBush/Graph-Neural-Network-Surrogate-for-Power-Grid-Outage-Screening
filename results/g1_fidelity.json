@@ -1,0 +1,351 @@
+{
+ "fidelity": [
+  {
+   "case": "case30",
+   "tolerances": {
+    "admittance_pu": 1e-09,
+    "power_mva": 1e-06,
+    "balance_mva": 2.9999999999999997e-05
+   },
+   "parse_max_abs_diff": 0.0,
+   "counts": {
+    "bus": 30,
+    "line": 34,
+    "trafo": 4,
+    "impedance": 3,
+    "gen": 5,
+    "ext_grid": 1,
+    "sgen": 0,
+    "load": 21,
+    "shunt": 2,
+    "eligible_outages": 38,
+    "bridges": 3,
+    "parallel_branches": 0
+   },
+   "units": {
+    "sn_mva": 100.0,
+    "base_mva": 100.0,
+    "f_hz": 60.0,
+    "vn_kv_matches_base_kv": true
+   },
+   "orientation": {
+    "all_pp_endpoints_match": true,
+    "trafo_from_is_hv": true
+   },
+   "base_pf": {
+    "converged": true,
+    "attempt": 1,
+    "iterations": 3,
+    "enforce_q_lims": false
+   },
+   "admittance_max_abs_err_pu": {
+    "Ybus": 7.105427357601002e-15,
+    "Yf": 9.155133597044475e-16,
+    "Yt": 9.155133597044475e-16
+   },
+   "admittance_scale_pu": 85.78937127600696,
+   "admittance_worst_branch": {
+    "row": 4,
+    "type": "line",
+    "err": 9.155133597044475e-16
+   },
+   "bus_mismatch_max_mva": 1.6658599686494e-08,
+   "branch_flow_max_abs_err_mva": 8.635265583219437e-13,
+   "branch_flow_scale_mva": 177.5542220299797,
+   "shunt_max_abs_err_mva": 8.881784197001252e-16,
+   "power_balance_residual_mva": {
+    "p": -1.5793332863722753e-08,
+    "q": -4.873891157330945e-08
+   },
+   "losses_mw": 20.358767145118733,
+   "internal_rate_a_max_abs_diff_mva": 2.842170943040401e-14,
+   "gen_limits_max_abs_diff": 0.0,
+   "gen_mapping": {
+    "gen": 5,
+    "ext_grid": 1
+   },
+   "controllable": {
+    "gen": [
+     true
+    ],
+    "ext_grid": [
+     false
+    ]
+   },
+   "slack_bus_matpower": 1,
+   "line_current_vs_mva_loading_max_rel_diff": 0.03510234680296003,
+   "PASS": true
+  },
+  {
+   "case": "case30",
+   "tolerances": {
+    "admittance_pu": 1e-09,
+    "power_mva": 1e-06,
+    "balance_mva": 2.9999999999999997e-05
+   },
+   "parse_max_abs_diff": 0.0,
+   "counts": {
+    "bus": 30,
+    "line": 34,
+    "trafo": 4,
+    "impedance": 3,
+    "gen": 5,
+    "ext_grid": 1,
+    "sgen": 0,
+    "load": 21,
+    "shunt": 2,
+    "eligible_outages": 38,
+    "bridges": 3,
+    "parallel_branches": 0
+   },
+   "units": {
+    "sn_mva": 100.0,
+    "base_mva": 100.0,
+    "f_hz": 60.0,
+    "vn_kv_matches_base_kv": true
+   },
+   "orientation": {
+    "all_pp_endpoints_match": true,
+    "trafo_from_is_hv": true
+   },
+   "base_pf": {
+    "converged": true,
+    "attempt": 1,
+    "iterations": 3,
+    "enforce_q_lims": true
+   },
+   "admittance_max_abs_err_pu": {
+    "Ybus": 7.105427357601002e-15,
+    "Yf": 9.155133597044475e-16,
+    "Yt": 9.155133597044475e-16
+   },
+   "admittance_scale_pu": 85.78937127600696,
+   "admittance_worst_branch": {
+    "row": 4,
+    "type": "line",
+    "err": 9.155133597044475e-16
+   },
+   "bus_mismatch_max_mva": 2.0723520921140077e-07,
+   "branch_flow_max_abs_err_mva": 7.294254156681171e-13,
+   "branch_flow_scale_mva": 170.25767896040313,
+   "shunt_max_abs_err_mva": 4.440892098500626e-16,
+   "power_balance_residual_mva": {
+    "p": -8.882486213224183e-08,
+    "q": -3.0233098868848174e-07
+   },
+   "losses_mw": 19.85095638382728,
+   "internal_rate_a_max_abs_diff_mva": 2.842170943040401e-14,
+   "gen_limits_max_abs_diff": 0.0,
+   "gen_mapping": {
+    "gen": 5,
+    "ext_grid": 1
+   },
+   "controllable": {
+    "gen": [
+     true
+    ],
+    "ext_grid": [
+     false
+    ]
+   },
+   "slack_bus_matpower": 1,
+   "line_current_vs_mva_loading_max_rel_diff": 0.08366846168899357,
+   "PASS": true
+  },
+  {
+   "case": "case118",
+   "tolerances": {
+    "admittance_pu": 1e-09,
+    "power_mva": 1e-06,
+    "balance_mva": 0.000118
+   },
+   "parse_max_abs_diff": 0.0,
+   "counts": {
+    "bus": 118,
+    "line": 175,
+    "trafo": 9,
+    "impedance": 2,
+    "gen": 53,
+    "ext_grid": 1,
+    "sgen": 0,
+    "load": 99,
+    "shunt": 14,
+    "eligible_outages": 177,
+    "bridges": 9,
+    "parallel_branches": 14
+   },
+   "units": {
+    "sn_mva": 100.0,
+    "base_mva": 100.0,
+    "f_hz": 60.0,
+    "vn_kv_matches_base_kv": true
+   },
+   "orientation": {
+    "all_pp_endpoints_match": true,
+    "trafo_from_is_hv": true
+   },
+   "base_pf": {
+    "converged": true,
+    "attempt": 1,
+    "iterations": 3,
+    "enforce_q_lims": false
+   },
+   "admittance_max_abs_err_pu": {
+    "Ybus": 5.684341886080802e-14,
+    "Yf": 7.32410687763558e-15,
+    "Yt": 7.32410687763558e-15
+   },
+   "admittance_scale_pu": 387.648128328481,
+   "admittance_worst_branch": {
+    "row": 121,
+    "type": "line",
+    "err": 7.32410687763558e-15
+   },
+   "bus_mismatch_max_mva": 5.64433024106399e-07,
+   "branch_flow_max_abs_err_mva": 4.949505237404582e-12,
+   "branch_flow_scale_mva": 799.5095947417851,
+   "shunt_max_abs_err_mva": 7.105427357601002e-15,
+   "power_balance_residual_mva": {
+    "p": -1.5521635532422806e-07,
+    "q": -7.055709829728585e-07
+   },
+   "losses_mw": 244.14802919669972,
+   "internal_rate_a_max_abs_diff_mva": 1.1368683772161603e-13,
+   "gen_limits_max_abs_diff": 0.0,
+   "gen_mapping": {
+    "gen": 53,
+    "ext_grid": 1
+   },
+   "controllable": {
+    "gen": [
+     true
+    ],
+    "ext_grid": [
+     false
+    ]
+   },
+   "slack_bus_matpower": 69,
+   "line_current_vs_mva_loading_max_rel_diff": 0.04823235404859453,
+   "PASS": true
+  },
+  {
+   "case": "case118",
+   "tolerances": {
+    "admittance_pu": 1e-09,
+    "power_mva": 1e-06,
+    "balance_mva": 0.000118
+   },
+   "parse_max_abs_diff": 0.0,
+   "counts": {
+    "bus": 118,
+    "line": 175,
+    "trafo": 9,
+    "impedance": 2,
+    "gen": 53,
+    "ext_grid": 1,
+    "sgen": 0,
+    "load": 99,
+    "shunt": 14,
+    "eligible_outages": 177,
+    "bridges": 9,
+    "parallel_branches": 14
+   },
+   "units": {
+    "sn_mva": 100.0,
+    "base_mva": 100.0,
+    "f_hz": 60.0,
+    "vn_kv_matches_base_kv": true
+   },
+   "orientation": {
+    "all_pp_endpoints_match": true,
+    "trafo_from_is_hv": true
+   },
+   "base_pf": {
+    "converged": true,
+    "attempt": 1,
+    "iterations": 2,
+    "enforce_q_lims": true
+   },
+   "admittance_max_abs_err_pu": {
+    "Ybus": 5.684341886080802e-14,
+    "Yf": 7.32410687763558e-15,
+    "Yt": 7.32410687763558e-15
+   },
+   "admittance_scale_pu": 387.648128328481,
+   "admittance_worst_branch": {
+    "row": 121,
+    "type": "line",
+    "err": 7.32410687763558e-15
+   },
+   "bus_mismatch_max_mva": 9.301384379616566e-07,
+   "branch_flow_max_abs_err_mva": 3.2180018122863403e-12,
+   "branch_flow_scale_mva": 808.3859351747618,
+   "shunt_max_abs_err_mva": 7.105427357601002e-15,
+   "power_balance_residual_mva": {
+    "p": -6.169036339542799e-07,
+    "q": -2.52778005460641e-06
+   },
+   "losses_mw": 246.0560243407078,
+   "internal_rate_a_max_abs_diff_mva": 1.1368683772161603e-13,
+   "gen_limits_max_abs_diff": 0.0,
+   "gen_mapping": {
+    "gen": 53,
+    "ext_grid": 1
+   },
+   "controllable": {
+    "gen": [
+     true
+    ],
+    "ext_grid": [
+     false
+    ]
+   },
+   "slack_bus_matpower": 69,
+   "line_current_vs_mva_loading_max_rel_diff": 0.09003391624486369,
+   "PASS": true
+  }
+ ],
+ "order_invariance": [
+  {
+   "case": "case30",
+   "n_outages": 38,
+   "orders": [
+    "forward",
+    "reverse",
+    "seeded shuffle"
+   ],
+   "bitwise_identical": true,
+   "attempt_histogram": {
+    "0": 1,
+    "1": 37
+   },
+   "nonconverged_rows": [
+    0
+   ],
+   "seconds_per_outage_forward": 0.024896473683934585,
+   "note": "operating point = PGLib file placeholders (not a dispatched condition)"
+  },
+  {
+   "case": "case118",
+   "n_outages": 177,
+   "orders": [
+    "forward",
+    "reverse",
+    "seeded shuffle"
+   ],
+   "bitwise_identical": true,
+   "attempt_histogram": {
+    "1": 174,
+    "0": 3
+   },
+   "nonconverged_rows": [
+    95,
+    103,
+    106
+   ],
+   "seconds_per_outage_forward": 0.07755024745760454,
+   "note": "operating point = PGLib file placeholders (not a dispatched condition)"
+  }
+ ],
+ "G1_PASS": true
+}

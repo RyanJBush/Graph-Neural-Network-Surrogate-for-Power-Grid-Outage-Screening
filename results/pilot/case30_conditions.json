@@ -1,0 +1,338 @@
+[
+ {
+  "condition_id": "case30-pilot-0000",
+  "g": 0.9634300920451121,
+  "status": "ACCEPTED",
+  "reason": "ACCEPTED",
+  "opf_cost": 7497.695305942647,
+  "audit": {
+   "max_mva_loading_ref_pi": 0.9999999882661395,
+   "n_branches_above_1": 0,
+   "max_v_violation": 0.0,
+   "max_gen_p_violation_mw": 8.207472475484544e-09,
+   "max_gen_q_violation_mvar": 0.0,
+   "max_slack_violation": 0.0,
+   "max_angle_diff_violation_deg": 0.0,
+   "max_abs_angle_diff_deg": 8.59177249408027,
+   "cost": 7497.695305942647
+  },
+  "base": {
+   "attempt": 1,
+   "iterations": 3,
+   "max_loading": 1.0000000098102066,
+   "n_v_low": 0,
+   "n_v_high": 0,
+   "vm_min": 0.9908220324134428,
+   "vm_max": 1.0599998921665583,
+   "n_gen_q_viol": 0,
+   "slack_p_mw": 215.81253046443055,
+   "slack_q_mvar": 8.247977510921805,
+   "slack_p_viol": false,
+   "slack_q_viol": false
+  },
+  "seconds": {
+   "opf": 1.7608386999927461,
+   "base_pf": 2.3062972000043374,
+   "screen_dc": 0.0009507000067969784,
+   "screen_proxy": 0.0001233000075444579,
+   "ac_all_outages": 0.8932141000113916
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0001",
+  "g": 1.0632770199464834,
+  "status": "REJECTED",
+  "reason": "OPF_FAIL",
+  "opf_cost": NaN,
+  "audit": {},
+  "base": {},
+  "seconds": {
+   "opf": 0.1813086000038311
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0002",
+  "g": 0.9302952471041871,
+  "status": "ACCEPTED",
+  "reason": "ACCEPTED",
+  "opf_cost": 6591.7369115751735,
+  "audit": {
+   "max_mva_loading_ref_pi": 0.9999998679952616,
+   "n_branches_above_1": 0,
+   "max_v_violation": 0.0,
+   "max_gen_p_violation_mw": 3.5842414118571124e-08,
+   "max_gen_q_violation_mvar": 0.0,
+   "max_slack_violation": 0.0,
+   "max_angle_diff_violation_deg": 0.0,
+   "max_abs_angle_diff_deg": 7.951249609350192,
+   "cost": 6591.7369115751735
+  },
+  "base": {
+   "attempt": 1,
+   "iterations": 3,
+   "max_loading": 1.0000000719307325,
+   "n_v_low": 0,
+   "n_v_high": 0,
+   "vm_min": 0.9985188136813496,
+   "vm_max": 1.0599993257469489,
+   "n_gen_q_viol": 0,
+   "slack_p_mw": 212.24240826366332,
+   "slack_q_mvar": 6.5759597188368195,
+   "slack_p_viol": false,
+   "slack_q_viol": false
+  },
+  "seconds": {
+   "opf": 0.163256799991359,
+   "base_pf": 0.01341369999863673,
+   "screen_dc": 0.00017210000078193843,
+   "screen_proxy": 4.579999949783087e-05,
+   "ac_all_outages": 0.5020549000037136
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0003",
+  "g": 1.0124493289063656,
+  "status": "ACCEPTED",
+  "reason": "ACCEPTED",
+  "opf_cost": 7811.530985159128,
+  "audit": {
+   "max_mva_loading_ref_pi": 1.0000000134030615,
+   "n_branches_above_1": 0,
+   "max_v_violation": 0.0,
+   "max_gen_p_violation_mw": 5.315441676617891e-12,
+   "max_gen_q_violation_mvar": 0.0,
+   "max_slack_violation": 0.0,
+   "max_angle_diff_violation_deg": 0.0,
+   "max_abs_angle_diff_deg": 8.449947500906296,
+   "cost": 7811.530985159128
+  },
+  "base": {
+   "attempt": 1,
+   "iterations": 3,
+   "max_loading": 1.0000000139030967,
+   "n_v_low": 0,
+   "n_v_high": 0,
+   "vm_min": 0.9838843438943407,
+   "vm_max": 1.0599999980996686,
+   "n_gen_q_viol": 0,
+   "slack_p_mw": 218.50905694612433,
+   "slack_q_mvar": 9.996516485800608,
+   "slack_p_viol": false,
+   "slack_q_viol": false
+  },
+  "seconds": {
+   "opf": 0.19329330000618938,
+   "base_pf": 0.014050800004042685,
+   "screen_dc": 0.00018310001178178936,
+   "screen_proxy": 4.810000245925039e-05,
+   "ac_all_outages": 0.6033851000102004
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0004",
+  "g": 0.9946472990530841,
+  "status": "REJECTED",
+  "reason": "OPF_FAIL",
+  "opf_cost": NaN,
+  "audit": {},
+  "base": {},
+  "seconds": {
+   "opf": 0.17443290000665002
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0005",
+  "g": 1.0126280776219256,
+  "status": "ACCEPTED",
+  "reason": "ACCEPTED",
+  "opf_cost": 8087.5421718303,
+  "audit": {
+   "max_mva_loading_ref_pi": 0.999999999907732,
+   "n_branches_above_1": 0,
+   "max_v_violation": 0.0,
+   "max_gen_p_violation_mw": 5.764036936276473e-11,
+   "max_gen_q_violation_mvar": 0.0,
+   "max_slack_violation": 0.0,
+   "max_angle_diff_violation_deg": 0.0,
+   "max_abs_angle_diff_deg": 8.960872524676724,
+   "cost": 8087.5421718303
+  },
+  "base": {
+   "attempt": 1,
+   "iterations": 3,
+   "max_loading": 0.9999999998191093,
+   "n_v_low": 0,
+   "n_v_high": 0,
+   "vm_min": 0.9822650760936168,
+   "vm_max": 1.059999999140475,
+   "n_gen_q_viol": 0,
+   "slack_p_mw": 218.09662234644236,
+   "slack_q_mvar": 9.524957993443813,
+   "slack_p_viol": false,
+   "slack_q_viol": false
+  },
+  "seconds": {
+   "opf": 0.17762600000423845,
+   "base_pf": 0.012373400008073077,
+   "screen_dc": 0.00015439999697264284,
+   "screen_proxy": 4.08000050811097e-05,
+   "ac_all_outages": 0.5009839999984251
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0006",
+  "g": 0.8739707777537336,
+  "status": "ACCEPTED",
+  "reason": "ACCEPTED",
+  "opf_cost": 7304.292479514237,
+  "audit": {
+   "max_mva_loading_ref_pi": 0.9999999850379492,
+   "n_branches_above_1": 0,
+   "max_v_violation": 0.0,
+   "max_gen_p_violation_mw": 8.950284807908957e-09,
+   "max_gen_q_violation_mvar": 0.0,
+   "max_slack_violation": 0.0,
+   "max_angle_diff_violation_deg": 0.0,
+   "max_abs_angle_diff_deg": 8.408854373800837,
+   "cost": 7304.292479514237
+  },
+  "base": {
+   "attempt": 1,
+   "iterations": 3,
+   "max_loading": 1.0000000056199079,
+   "n_v_low": 0,
+   "n_v_high": 0,
+   "vm_min": 0.9928467075191784,
+   "vm_max": 1.059999870965286,
+   "n_gen_q_viol": 0,
+   "slack_p_mw": 215.3816021474516,
+   "slack_q_mvar": 8.278876123754667,
+   "slack_p_viol": false,
+   "slack_q_viol": false
+  },
+  "seconds": {
+   "opf": 0.15669810000690632,
+   "base_pf": 0.01284329999180045,
+   "screen_dc": 0.0001573999907122925,
+   "screen_proxy": 4.2800005758181214e-05,
+   "ac_all_outages": 0.4714489999896614
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0007",
+  "g": 0.9110880956771683,
+  "status": "ACCEPTED",
+  "reason": "ACCEPTED",
+  "opf_cost": 7148.173282759509,
+  "audit": {
+   "max_mva_loading_ref_pi": 0.9999999511093074,
+   "n_branches_above_1": 0,
+   "max_v_violation": 0.0,
+   "max_gen_p_violation_mw": 1.4118684993677759e-08,
+   "max_gen_q_violation_mvar": 0.0,
+   "max_slack_violation": 0.0,
+   "max_angle_diff_violation_deg": 0.0,
+   "max_abs_angle_diff_deg": 8.331166282888866,
+   "cost": 7148.173282759509
+  },
+  "base": {
+   "attempt": 1,
+   "iterations": 3,
+   "max_loading": 0.9999999883615178,
+   "n_v_low": 0,
+   "n_v_high": 0,
+   "vm_min": 0.9948772183784353,
+   "vm_max": 1.0599997108854533,
+   "n_gen_q_viol": 0,
+   "slack_p_mw": 214.68718230230084,
+   "slack_q_mvar": 7.863782488202594,
+   "slack_p_viol": false,
+   "slack_q_viol": false
+  },
+  "seconds": {
+   "opf": 0.15961200000310782,
+   "base_pf": 0.012900200003059581,
+   "screen_dc": 0.00015809999604243785,
+   "screen_proxy": 4.119999357499182e-05,
+   "ac_all_outages": 0.485338700003922
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0008",
+  "g": 1.0090748086409909,
+  "status": "ACCEPTED",
+  "reason": "ACCEPTED",
+  "opf_cost": 7693.019332312386,
+  "audit": {
+   "max_mva_loading_ref_pi": 1.0000000097396489,
+   "n_branches_above_1": 0,
+   "max_v_violation": 0.0,
+   "max_gen_p_violation_mw": 7.15180440542357e-11,
+   "max_gen_q_violation_mvar": 0.0,
+   "max_slack_violation": 0.0,
+   "max_angle_diff_violation_deg": 0.0,
+   "max_abs_angle_diff_deg": 8.230232592766871,
+   "cost": 7693.019332312386
+  },
+  "base": {
+   "attempt": 1,
+   "iterations": 3,
+   "max_loading": 1.0000000100592845,
+   "n_v_low": 0,
+   "n_v_high": 0,
+   "vm_min": 0.9760220169671576,
+   "vm_max": 1.0599999993701286,
+   "n_gen_q_viol": 0,
+   "slack_p_mw": 217.9651654948791,
+   "slack_q_mvar": 9.936336686024877,
+   "slack_p_viol": false,
+   "slack_q_viol": false
+  },
+  "seconds": {
+   "opf": 0.1837674000125844,
+   "base_pf": 0.01423669999348931,
+   "screen_dc": 0.00016239999968092889,
+   "screen_proxy": 4.230000195093453e-05,
+   "ac_all_outages": 0.5004762999888044
+  }
+ },
+ {
+  "condition_id": "case30-pilot-0009",
+  "g": 0.9527937544802938,
+  "status": "ACCEPTED",
+  "reason": "ACCEPTED",
+  "opf_cost": 7521.00590338363,
+  "audit": {
+   "max_mva_loading_ref_pi": 1.0000000018918929,
+   "n_branches_above_1": 0,
+   "max_v_violation": 0.0,
+   "max_gen_p_violation_mw": 6.661142093369052e-09,
+   "max_gen_q_violation_mvar": 0.0,
+   "max_slack_violation": 0.0,
+   "max_angle_diff_violation_deg": 0.0,
+   "max_abs_angle_diff_deg": 8.582094500048278,
+   "cost": 7521.00590338363
+  },
+  "base": {
+   "attempt": 1,
+   "iterations": 3,
+   "max_loading": 1.0000000199562078,
+   "n_v_low": 0,
+   "n_v_high": 0,
+   "vm_min": 0.9900500916170488,
+   "vm_max": 1.0599998999639197,
+   "n_gen_q_viol": 0,
+   "slack_p_mw": 216.28329080915393,
+   "slack_q_mvar": 8.624118883890615,
+   "slack_p_viol": false,
+   "slack_q_viol": false
+  },
+  "seconds": {
+   "opf": 0.1610245999909239,
+   "base_pf": 0.012649800002691336,
+   "screen_dc": 0.0001598999951966107,
+   "screen_proxy": 4.0700004319660366e-05,
+   "ac_all_outages": 0.4801943000056781
+  }
+ }
+]
