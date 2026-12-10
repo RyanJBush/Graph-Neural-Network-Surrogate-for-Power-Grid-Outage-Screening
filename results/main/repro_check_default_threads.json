@@ -1,0 +1,36 @@
+{
+ "REPRO_PASS": false,
+ "conditions": [
+  {
+   "condition_id": "case118-main-0199",
+   "split": "train",
+   "status_match": true,
+   "loading_post_bitwise": true,
+   "converged_equal": true,
+   "scores_bitwise": false,
+   "base_state_bitwise": true,
+   "opf_cost_equal": true
+  },
+  {
+   "condition_id": "case118-main-0007",
+   "split": "val",
+   "status_match": true,
+   "loading_post_bitwise": true,
+   "converged_equal": true,
+   "scores_bitwise": false,
+   "base_state_bitwise": true,
+   "opf_cost_equal": true
+  },
+  {
+   "condition_id": "case118-main-0000",
+   "split": "train",
+   "status_match": true,
+   "loading_post_bitwise": true,
+   "converged_equal": true,
+   "scores_bitwise": false,
+   "base_state_bitwise": true,
+   "opf_cost_equal": true
+  }
+ ],
+ "note": "fresh process, reverse index order, same machine"
+}

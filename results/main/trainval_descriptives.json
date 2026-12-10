@@ -1,0 +1,161 @@
+{
+ "note": "train and validation only; test labels not opened",
+ "train": {
+  "n_conditions": 120,
+  "g": {
+   "p0": 0.853314,
+   "p10": 0.878803,
+   "p50": 0.975612,
+   "p90": 1.063209,
+   "p100": 1.098713
+  },
+  "opf_cost": {
+   "p0": 77562.495225,
+   "p10": 82815.407042,
+   "p50": 94355.244529,
+   "p90": 108676.647175,
+   "p100": 118798.409595
+  },
+  "base_max_loading": {
+   "p0": 1.0,
+   "p10": 1.0,
+   "p50": 1.0,
+   "p90": 1.0,
+   "p100": 1.000001
+  },
+  "binding_branches_per_condition(>=0.999)": {
+   "p0": 1.0,
+   "p10": 1.0,
+   "p50": 2.0,
+   "p90": 3.0,
+   "p100": 3.0
+  },
+  "n_outages": 21240,
+  "n_nonconverged_outages": 44,
+  "label_1.001": {
+   "positive_contingencies": 8533,
+   "prevalence": 0.4026,
+   "conditions_with_positive": 120,
+   "positives_per_condition": {
+    "min": 26,
+    "median": 90.0,
+    "max": 111
+   },
+   "positive_branch_pairs": 13995,
+   "positives_by_outage_type": {
+    "line": 7647,
+    "trafo": 886
+   }
+  },
+  "label_1.05": {
+   "positive_contingencies": 3428,
+   "prevalence": 0.1617,
+   "conditions_with_positive": 120,
+   "positives_per_condition": {
+    "min": 18,
+    "median": 29.0,
+    "max": 46
+   },
+   "positive_branch_pairs": 6246,
+   "positives_by_outage_type": {
+    "line": 2703,
+    "trafo": 725
+   }
+  },
+  "post_outage_max_loading_converged": {
+   "p1": 0.988154,
+   "p10": 1.0,
+   "p25": 1.0,
+   "p50": 1.0001,
+   "p75": 1.014446,
+   "p90": 1.112301,
+   "p99": 1.794158
+  },
+  "post_violations_outages": {
+   "v_high": 10463,
+   "v_low": 347,
+   "gen_q": 0,
+   "slack_q": 655,
+   "slack_p": 2
+  }
+ },
+ "val": {
+  "n_conditions": 40,
+  "g": {
+   "p0": 0.854888,
+   "p10": 0.873208,
+   "p50": 0.957662,
+   "p90": 1.06678,
+   "p100": 1.097366
+  },
+  "opf_cost": {
+   "p0": 79546.939045,
+   "p10": 80520.031126,
+   "p50": 92672.067032,
+   "p90": 105350.798357,
+   "p100": 115154.664695
+  },
+  "base_max_loading": {
+   "p0": 0.999986,
+   "p10": 1.0,
+   "p50": 1.0,
+   "p90": 1.0,
+   "p100": 1.0
+  },
+  "binding_branches_per_condition(>=0.999)": {
+   "p0": 1.0,
+   "p10": 1.0,
+   "p50": 1.0,
+   "p90": 3.0,
+   "p100": 3.0
+  },
+  "n_outages": 7080,
+  "n_nonconverged_outages": 10,
+  "label_1.001": {
+   "positive_contingencies": 2637,
+   "prevalence": 0.373,
+   "conditions_with_positive": 40,
+   "positives_per_condition": {
+    "min": 28,
+    "median": 54.0,
+    "max": 109
+   },
+   "positive_branch_pairs": 4241,
+   "positives_by_outage_type": {
+    "line": 2353,
+    "trafo": 284
+   }
+  },
+  "label_1.05": {
+   "positive_contingencies": 1081,
+   "prevalence": 0.1529,
+   "conditions_with_positive": 40,
+   "positives_per_condition": {
+    "min": 18,
+    "median": 25.5,
+    "max": 39
+   },
+   "positive_branch_pairs": 1932,
+   "positives_by_outage_type": {
+    "line": 844,
+    "trafo": 237
+   }
+  },
+  "post_outage_max_loading_converged": {
+   "p1": 0.97933,
+   "p10": 0.999993,
+   "p25": 1.0,
+   "p50": 1.00003,
+   "p75": 1.010853,
+   "p90": 1.108257,
+   "p99": 1.762829
+  },
+  "post_violations_outages": {
+   "v_high": 3606,
+   "v_low": 103,
+   "gen_q": 0,
+   "slack_q": 115,
+   "slack_p": 3
+  }
+ }
+}

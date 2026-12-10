@@ -1,0 +1,146 @@
+{
+ "GATE_PASS": true,
+ "checks": {
+  "artifact_hashes": {
+   "pass": true,
+   "n_files": 10,
+   "mismatched": [],
+   "unlisted": []
+  },
+  "protocol_config_compliance": {
+   "pass": true,
+   "commit": "b86afa439393cc634c1005ab078cde56eda31770",
+   "describe": "freeze-1a"
+  },
+  "accepted_count": {
+   "pass": true,
+   "accepted": 200,
+   "sampled": 200
+  },
+  "split_counts": {
+   "pass": true,
+   "counts": {
+    "train": 120,
+    "val": 40,
+    "test": 40
+   }
+  },
+  "split_disjoint_and_complete": {
+   "pass": true
+  },
+  "split_reproducible_from_salt": {
+   "pass": true,
+   "salt": "gridscreen-freeze1-split-v1"
+  },
+  "split_column_matches": {
+   "pass": true
+  },
+  "reason_codes_valid": {
+   "pass": true,
+   "counts": {
+    "ACCEPTED": 200
+   }
+  },
+  "indices_contiguous": {
+   "pass": true
+  },
+  "condition_ids_main_only": {
+   "pass": true
+  },
+  "train_file_ids_match_split": {
+   "pass": true
+  },
+  "val_file_ids_match_split": {
+   "pass": true
+  },
+  "test_file_ids_match_split": {
+   "pass": true
+  },
+  "no_duplicate_conditions": {
+   "pass": true,
+   "min_pairwise_maxabs_mw": 6.158415097256338
+  },
+  "pilot_conditions_absent": {
+   "pass": true,
+   "min_maxabs_mw_to_20_pilot": 6.259701008905822,
+   "seeds": {
+    "main": 2026120902,
+    "pilot": 2026120901
+   }
+  },
+  "nearest_neighbour_diagnostic": {
+   "pass": true,
+   "train_within_median_mw": 10.39991147234187,
+   "test_to_train_median_mw": 10.053182053418894,
+   "note": "load-space only; diagnostic, not a decision"
+  },
+  "outage_rows_eligible": {
+   "pass": true
+  },
+  "train_labels_shape_mask_finite": {
+   "pass": true,
+   "n_conditions": 120,
+   "n_nonconverged_outages": 44
+  },
+  "train_base_state_finite": {
+   "pass": true
+  },
+  "val_labels_shape_mask_finite": {
+   "pass": true,
+   "n_conditions": 40,
+   "n_nonconverged_outages": 10
+  },
+  "val_base_state_finite": {
+   "pass": true
+  },
+  "test_labels_shape_mask_finite": {
+   "pass": true,
+   "n_conditions": 40,
+   "n_nonconverged_outages": 19
+  },
+  "test_base_state_finite": {
+   "pass": true
+  },
+  "feature_firewall": {
+   "pass": true,
+   "imports": [
+    "__future__",
+    "benchmark",
+    "dataclasses",
+    "lodf",
+    "networkx",
+    "numpy"
+   ],
+   "banned_tokens_found": []
+  },
+  "feature_dimensions": {
+   "pass": true,
+   "gbm_features": 100,
+   "node_features": 21,
+   "edge_features": 18,
+   "gbm_rows_per_condition": 32745
+  },
+  "baseline_scores_reproduce_from_base_state": {
+   "pass": true,
+   "max_abs_diff": 2.708944180085382e-14
+  },
+  "independent_dispatch_feasibility": {
+   "pass": true,
+   "worst": {
+    "flow_vs_ref_mva": 1.3896123358151004e-11,
+    "bus_mismatch_mva": 1.1572272476047936e-07,
+    "loading_max": 1.0000008577539352,
+    "v_violation": 0.0,
+    "gen_p_violation_mw": 6.394384396079506e-09,
+    "pv_gen_q_violation_mvar": 0.0,
+    "slack_p_violation_mw": 0.0,
+    "angle_violation_deg": 0.0
+   },
+   "note": "slack Q is unlimited in AC PF (pandapower enforce_q_lims excludes ref gen); reported in A8 stats"
+  },
+  "test_support_B7": {
+   "pass": null,
+   "status": "DEFERRED to final locked evaluation (PROTOCOL B7)"
+  }
+ }
+}
