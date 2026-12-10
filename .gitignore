@@ -2,5 +2,11 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+# npz outputs are ignored except the final per-branch test predictions (audit evidence, ~15 MB)
 results/**/*.npz
-data/generated/
+!results/final/test_branch_predictions.npz
+# generated data: the 21 MB main dataset is committed (audit evidence); the 4.1 GB model cache is not
+data/generated/*
+!data/generated/main/
+# personal publication and interview notes (not for the public repo)
+private/

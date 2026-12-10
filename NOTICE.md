@@ -10,6 +10,9 @@ commit `dc6be4b2f85ca0e776952ec22cbd4c22396ea5a3`. SHA-256 hashes: `SHA256SUMS` 
   cases (IEEE Common Data Format, archived at the University of Washington Power Systems Test Case
   Archive, Richard D. Christie), as stated in the file headers.
 - Changes: none to the files. This project derives operating conditions (load scaling, OPF dispatch)
-  from them at run time; derived datasets will carry this attribution.
+  from them at run time.
+- `data/generated/main/` (committed) is a derived dataset: operating conditions, OPF dispatches and AC
+  post-outage loadings computed from `pglib_opf_case118_ieee.m`. It is distributed under CC BY 4.0 with
+  the attribution above; the derivation is described in `docs/PROTOCOL.md`.
 
 Project code is under the MIT license (`LICENSE`).
